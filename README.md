@@ -17,7 +17,7 @@ This is where to report problems and suggest improvements for the Course Compass
 
 ## Response times
 
-We aim to reply within 2 working days (UK, Monday to Friday). If a plugin stops your Moodle site working, put **URGENT** at the start of the title and we'll look at it first.
+We aim to reply within 3 working days (UK, Monday to Friday). If a plugin stops your Moodle site working, put **URGENT** at the start of the title and we'll look at it first.
 
 ## Other help
 
