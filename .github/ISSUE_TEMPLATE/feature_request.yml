@@ -1,0 +1,28 @@
+name: Feature request
+description: An idea to make one of the plugins better.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: plugin
+    attributes:
+      label: Which plugin?
+      options:
+        - Compass Wayfinder
+        - Compass AI Waypoint
+        - Compass Tracks
+        - Compass Lookout
+        - A new plugin
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do that you can't do now?
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who would use it?
+      description: For example teachers, learners or admins, and roughly how many.

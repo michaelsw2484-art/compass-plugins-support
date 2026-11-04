@@ -1,0 +1,66 @@
+name: Bug report
+description: Something in one of the plugins is not working as it should.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for reporting this. Please don't include passwords, API keys or learners' personal information."
+  - type: dropdown
+    id: plugin
+    attributes:
+      label: Which plugin?
+      options:
+        - Compass Wayfinder
+        - Compass AI Waypoint
+        - Compass Tracks
+        - Compass Lookout
+    validations:
+      required: true
+  - type: input
+    id: pluginversion
+    attributes:
+      label: Plugin version
+      description: Site administration > Plugins > Plugins overview, for example 1.0.2
+    validations:
+      required: true
+  - type: input
+    id: moodleversion
+    attributes:
+      label: Moodle version
+      description: Site administration > Notifications shows it at the bottom, for example 4.5.3 or 5.1
+    validations:
+      required: true
+  - type: dropdown
+    id: database
+    attributes:
+      label: Database
+      options:
+        - MySQL or MariaDB
+        - PostgreSQL
+        - Other or not sure
+  - type: input
+    id: theme
+    attributes:
+      label: Theme
+      description: For example Boost (Moodle's default)
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+        3. See ...
+  - type: textarea
+    id: errors
+    attributes:
+      label: Error messages or screenshots
+      description: Turn on debugging (Site administration > Development > Debugging) to see the full error, then paste it here. Screenshots can be dragged in.
