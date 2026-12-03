@@ -7,7 +7,14 @@ This is where to report problems and suggest improvements for the Course Compass
 | Compass Wayfinder | `local_courseindexsearch` | Course index search, Ctrl+K quick jump, study planner and notes |
 | Compass AI Waypoint | `local_compasswaypoint` | Quiz questions written by AI from your own course material |
 | Compass Tracks | `assignfeedback_compasstracks` | Track-changes marking for assignments |
+| Compass Course Translate | `filter_compasstranslate` | Translate courses for every learner |
 | Compass Lookout | `local_compasslookout` | Alerts when a course change will affect learners |
+| Compass Extensions | `local_compassextensions` | Student extension requests |
+| Compass Credits | `local_compasscredits` | CEU and CPD credit tracking |
+| Compass Team Manager | `local_compassteammanager` | Manager tools for teams |
+| Compass Journey | `local_compassjourney` | Automated learner journeys |
+| Compass WatchComplete (free) | `mod_watchcomplete` | Video completion for everyone |
+| CompassFont (free) | `block_compassfont` | Course font colours |
 
 ## Report a problem
 
