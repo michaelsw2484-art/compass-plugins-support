@@ -11,7 +11,14 @@ body:
         - Compass Wayfinder
         - Compass AI Waypoint
         - Compass Tracks
+        - Compass Course Translate
         - Compass Lookout
+        - Compass Extensions
+        - Compass Credits
+        - Compass Team Manager
+        - Compass Journey
+        - Compass WatchComplete
+        - CompassFont
         - A new plugin
     validations:
       required: true
